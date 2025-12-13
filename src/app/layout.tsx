@@ -77,7 +77,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es" className="dark">
-      <GoogleTagManager gtmId="GTM-XYZ" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW6TSKYLV4"></script>
+    <GoogleTagManager gtmId="GTM-XYZ" />
       <body
         className={`min-h-screen antialiased bg-background text-foreground   ${inter.className}`}
       >
