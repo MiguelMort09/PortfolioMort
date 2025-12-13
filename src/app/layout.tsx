@@ -2,7 +2,7 @@ import type React from "react";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { GoogleTagManager } from "@next/third-parties/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import Footer from "@/app/components/footer";
 import JsonLd from "@/app/components/json-ld";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s | MiguelMort.dev",
   },
   description:
-    "Portfolio de Miguel E. Uicab Canabal. Ingeniero en Tecnologías de Software especializado en Laravel, React, y desarrollo de aplicaciones web modernas.",
+      "Portfolio de Miguel E. Uicab Canabal. Ingeniero en Tecnologías de Software especializado en Laravel, React, y desarrollo de aplicaciones web modernas.",
   keywords: [
     "Miguel Uicab",
     "Desarrollador Web",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     url: "https://miguelmort.dev",
     title: "MiguelMort.dev | Ingeniero de Software",
     description:
-      "Transformando ideas en soluciones digitales robustas. Especialista en Laravel y arquitecturas escalables.",
+        "Transformando ideas en soluciones digitales robustas. Especialista en Laravel y arquitecturas escalables.",
     siteName: "MiguelMort.dev",
     images: [
       {
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "MiguelMort.dev | Ingeniero de Software",
     description:
-      "Portfolio de Miguel E. Uicab Canabal. Especialista en Laravel y desarrollo web.",
+        "Portfolio de Miguel E. Uicab Canabal. Especialista en Laravel y desarrollo web.",
     creator: "@MiguelMort",
     images: ["/og-image.jpg"],
   },
@@ -71,21 +71,21 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
-  children,
-}: {
+                                     children,
+                                   }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="es" className="dark">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LW6TSKYLV4"></script>
-    <GoogleTagManager gtmId="GTM-XYZ" />
+      <html lang="es" className="dark">
+      {/* ⬅️ ¡ESTO ES LO QUE NECESITAS! */}
+      <GoogleAnalytics gaId="G-LW6TSKYLV4" />
       <body
-        className={`min-h-screen antialiased bg-background text-foreground   ${inter.className}`}
+          className={`min-h-screen antialiased bg-background text-foreground   ${inter.className}`}
       >
-        <JsonLd />
-        {children}
-        <Footer />
+      <JsonLd />
+      {children}
+      <Footer />
       </body>
-    </html>
+      </html>
   );
 }
