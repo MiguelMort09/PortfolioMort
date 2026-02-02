@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Miguel Ernesto Uicab Canabal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        @page { size: letter; margin: 0; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: white;
+            line-height: 1.3;
+            font-size: 9.5px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 8.5in;
+            height: 11in;
+            margin: 0 auto;
+            padding: 0.4in 0.5in;
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2.5px solid #2E5CB8;
+            padding-bottom: 8px;
+            margin-bottom: 11px;
+        }
+
+        .header h1 {
+            color: #2E5CB8;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #555;
+            font-size: 10px;
+            margin-bottom: 6px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 8.5px;
+            color: #2E5CB8;
+        }
+
+        .section { margin-bottom: 11px; }
+
+        .section-title {
+            color: #2E5CB8;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            padding-bottom: 3px;
+            border-bottom: 1.5px solid #2E5CB8;
+        }
+
+        .section-content {
+            font-size: 9px;
+            color: #333;
+            text-align: justify;
+            line-height: 1.3;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 7px;
+            font-size: 8.5px;
+        }
+
+        .skill-category { margin-bottom: 4px; line-height: 1.25; }
+        .skill-category strong { color: #2E5CB8; }
+
+        .job { margin-bottom: 10px; }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .job-title {
+            color: #2E5CB8;
+            font-weight: 700;
+            font-size: 9.5px;
+        }
+
+        .job-date {
+            color: #2E5CB8;
+            font-size: 8px;
+            font-style: italic;
+            font-weight: 600;
+        }
+
+        .job-company {
+            color: #666;
+            font-size: 9px;
+            margin-bottom: 4px;
+            font-style: italic;
+        }
+
+        .job ul {
+            margin-left: 12px;
+            font-size: 8.5px;
+        }
+
+        .job li {
+            margin-bottom: 2px;
+            line-height: 1.25;
+        }
+
+        .tech-stack {
+            color: #666;
+            font-size: 7.5px;
+            font-style: italic;
+            margin-top: 2px;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+        }
+
+        .education-item, .project-item { margin-bottom: 6px; }
+
+        .education-item strong, .project-item strong {
+            color: #333;
+            font-size: 9px;
+            display: block;
+        }
+
+        .education-item .details {
+            color: #666;
+            font-size: 8px;
+            line-height: 1.25;
+        }
+
+        .project-item ul {
+            margin-left: 12px;
+            font-size: 8px;
+            margin-top: 2px;
+        }
+
+        .project-item li { margin-bottom: 2px; }
+
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>MIGUEL ERNESTO UICAB CANABAL</h1>
+        <div class="subtitle">
+            Full Stack Developer | Laravel & React Specialist | SaaS Architecture & Scalable Backend Systems
+        </div>
+        <div class="contact-info">
+            <span>✉ <a href="mailto:devmigueluicab@gmail.com">devmigueluicab@gmail.com</a></span>
+            <span>📱 <a href="tel:+529821029767">+52 982 102 9767</a></span>
+            <span>🌐 <a href="https://miguelmort.dev" target="_blank">miguelmort.dev</a></span>
+            <span>💼 <a href="https://github.com/MiguelMort09" target="_blank">github.com/MiguelMort09</a></span>
+            <span>📍 Querétaro, México</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Profile</h2>
+        <div class="section-content">
+            Versatile Full Stack Developer with over 3 years of enterprise experience and 1 year
+            building own SaaS projects. I excel at translating business needs into scalable
+            technical solutions, understanding complex processes and defining them as clear,
+            executable requirements. My experience spans the full development lifecycle: from
+            requirements gathering and architecture design to implementation, infrastructure
+            configuration and production deployment. I have delivered complete electronic invoicing
+            solutions, multitenancy systems and business-critical applications using modern
+            architectural patterns. Proactive in implementing best practices and staying current
+            with emerging technologies. Passionate about solving real problems with clean,
+            maintainable code.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div>
+                <div class="skill-category">
+                    <strong>Backend:</strong>
+                    <strong>PHP 8+</strong> (strict typing, enums, attributes),
+                    <strong>Laravel 8/9/10/11</strong>, <strong>Symfony</strong>,
+                    Python, Java, Livewire, Eloquent ORM, API REST/SOAP, Web Services
+                </div>
+                <div class="skill-category">
+                    <strong>Frontend:</strong>
+                    React, Inertia.js, Vue.js, TypeScript, JavaScript ES6+,
+                    Tailwind CSS, Alpine.js
+                </div>
+                <div class="skill-category">
+                    <strong>DevOps & CI/CD:</strong>
+                    AWS (EC2, RDS, S3), Docker, Nginx, GitHub Actions, GitLab CI/CD,
+                    Server Configuration, Plesk
+                </div>
+            </div>
+            <div>
+                <div class="skill-category">
+                    <strong>Databases:</strong>
+                    MySQL, PostgreSQL, SQLite, Firestore, Redis, Query Optimization
+                </div>
+                <div class="skill-category">
+                    <strong>Architecture & Patterns:</strong>
+                    <strong>Domain-Driven Design (DDD)</strong> (Aggregates, Value Objects,
+                    Repositories, Bounded Contexts), <strong>Message-Driven Systems</strong>,
+                    <strong>Event Sourcing</strong>, CQRS, Event-Driven Architecture,
+                    Clean Architecture, SOLID, Microservices
+                </div>
+                <div class="skill-category">
+                    <strong>Integrations & Analysis:</strong>
+                    SAP, Stripe, Electronic Invoicing (CFDI), Google Maps API, GeoJSON,
+                    Amazon SES, Third-party APIs, Requirements Analysis,
+                    Business Process Definition, Agile/Scrum, Data Analysis
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-header">
+                <div class="job-title">Web Developer</div>
+                <div class="job-date">Jul 2022 - Nov 2023</div>
+            </div>
+            <div class="job-company">– Grupo Icarus</div>
+            <ul>
+                <li>
+                    Maintenance and modernization of legacy systems in <strong>PHP 7.x</strong> and
+                    <strong>Laravel 8</strong>, refactoring monolithic codebases toward service-oriented
+                    and <strong>Message-Driven Architectures</strong>.
+                </li>
+                <li>
+                    Generation of dynamic reports with <strong>Jasper Reports</strong> for export in
+                    multiple formats (PDF, Excel, CSV). Used <strong>queue-based processing</strong>
+                    for report generation.
+                </li>
+                <li>
+                    Containerization with <strong>Docker</strong> and <strong>AWS infrastructure</strong>
+                    administration (EC2, RDS, S3) with automated backups.
+                </li>
+                <li>
+                    Project management with clients: requirements gathering, estimation and planning.
+                    Participation in <strong>Agile/Scrum</strong>.
+                </li>
+            </ul>
+            <div class="tech-stack">
+                Tech: PHP 7.x, Laravel 8, JavaScript, Jasper Reports, Docker, AWS, MySQL
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div class="job-title">Web Developer</div>
+                <div class="job-date">Nov 2023 - Feb 2024</div>
+            </div>
+            <div class="job-company">– Junkyard</div>
+            <ul>
+                <li>
+                    Development of custom <strong>CMDB system</strong> with <strong>Laravel (Eloquent ORM)</strong>
+                    and modern JavaScript (ES6+) for comprehensive IT asset management. Applied
+                    <strong>DDD approach</strong> with bounded contexts for Asset Management, User
+                    Administration and Tracking.
+                </li>
+                <li>
+                    Implementation of <strong>Docker</strong> container architecture for reproducible
+                    environments. Configuration of <strong>CI/CD</strong> pipelines with Git. Implemented
+                    <strong>Event-Driven notifications</strong> for system changes.
+                </li>
+                <li>
+                    Configuration of <strong>FAVEO</strong> platform for support ticket management with
+                    custom automation modules.
+                </li>
+            </ul>
+            <div class="tech-stack">
+                Tech: <strong>Laravel</strong>, JavaScript ES6+, <strong>DDD</strong>, Docker, FAVEO, MySQL, Git, CI/CD
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div class="job-title">Web Developer</div>
+                <div class="job-date">Nov 2023 - Apr 2024</div>
+            </div>
+            <div class="job-company">– LALA (Sauro Consulting)</div>
+            <ul>
+                <li>
+                    Fullstack development for corporate administrative portal with <strong>PHP 8+</strong>
+                    and <strong>Laravel 9/10</strong>. Implementation of robust backend applying
+                    <strong>DDD principles</strong> with separation between domain logic, application
+                    services and infrastructure layers. Developed dynamic interfaces with Blade and
+                    modern JavaScript.
+                </li>
+                <li>
+                    Bidirectional integration with <strong>SAP</strong> through <strong>SOAP/REST</strong>
+                    web services for critical business transactions, data synchronization and automated
+                    processes. Implemented <strong>Message-Driven Architecture</strong> for asynchronous
+                    CFDI processing (v3.3 & v4.0) and <strong>Event Sourcing</strong> for audit trails
+                    and compliance tracking.
+                </li>
+                <li>
+                    Development of cross-platform mobile application with <strong>Apache Cordova</strong>
+                    for mobile access to administrative system. Implementation of push notifications
+                    with <strong>Amazon SES</strong> using <strong>domain events</strong> for approval
+                    processes with role-based access control.
+                </li>
+                <li>
+                    SQL query optimization and database performance tuning, improving response times
+                    by <strong>40%</strong>. Managed background jobs with Laravel queues.
+                </li>
+            </ul>
+            <div class="tech-stack">
+                Tech: <strong>PHP 8+</strong>, <strong>Laravel 9/10</strong>, JavaScript ES6+,
+                <strong>DDD</strong>, <strong>Message-Driven Architecture</strong>,
+                <strong>Event Sourcing</strong>, Apache Cordova, SAP, Amazon SES, MySQL
+            </div>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div class="job-title">Independent Developer / Freelance</div>
+                <div class="job-date">May 2024 - Present</div>
+            </div>
+            <div class="job-company">– SaaS Projects and Consulting</div>
+            <ul>
+                <li>
+                    <strong>KOVAYA'S GYM (Gym Management SaaS):</strong>
+                    Multitenancy platform with <strong>Laravel 11 + Inertia.js + React</strong>.
+                    Applied <strong>Domain-Driven Design (DDD)</strong> with clear separation of
+                    domain, application and infrastructure layers. Implemented <strong>Event-Driven
+                    Architecture</strong> through domain events for membership lifecycle, class bookings
+                    and payment processing. Complete system for memberships, biometric access control,
+                    payment tracking, client management and analytical reports. Clean architecture
+                    <strong>(SOLID)</strong> and reusable <strong>TypeScript</strong> components.
+                </li>
+
+                <li>
+                    <strong>KOVAYA POS:</strong>
+                    Integrated point of sale system with <strong>Message-Driven Architecture</strong>
+                    for asynchronous processing. Inventory management, sales, electronic invoicing
+                    and real-time reports. Granular role/permission system and deployment on
+                    <strong>AWS</strong> with high availability. Implemented <strong>Event Sourcing</strong>
+                    for complete audit trails and transaction history.
+                </li>
+
+                <li>
+                    <strong>University Student Portal:</strong>
+                    Complete refactoring with <strong>Laravel 10 + Vue.js</strong>. Applied
+                    <strong>DDD</strong> with bounded contexts for Student, Course, Enrollment and
+                    Grade domains. Implemented <strong>Event-Driven notifications</strong> for enrollment
+                    changes and grade publications. Comprehensive academic system with enrollment
+                    management, grades, schedules, online payments, official document generation and
+                    student-teacher communication. <strong>60% performance improvement</strong> and
+                    <strong>2FA</strong> authentication.
+                </li>
+
+                <li>
+                    <strong>Imnovart (Print Shop System):</strong>
+                    Complete SaaS structured around <strong>DDD</strong> and <strong>Event-Driven
+                    workflows</strong>. Implemented domain events for order lifecycle, production status
+                    changes and inventory updates. Used <strong>message queues</strong> to handle
+                    asynchronous printing jobs. Automated online quotation, order and production
+                    management, material inventory control, cost and margin calculation, delivery
+                    tracking and real-time notifications.
+                </li>
+
+                <li>
+                    <strong>Demographic Data Analysis:</strong>
+                    Built an <strong>Event-Driven data processing pipeline</strong> for large-scale
+                    demographic datasets. Implemented <strong>Message-Based ETL workflows</strong> for
+                    data ingestion, cleaning and processing. Consulting project for population data
+                    analysis with generation of statistical reports and interactive dashboards for
+                    decision making, using optimized read models.
+                </li>
+            </ul>
+            <div class="tech-stack">
+                Tech: <strong>PHP 8+</strong>, <strong>Laravel 10/11</strong>, Inertia.js, React, Vue.js,
+                <strong>TypeScript</strong>, <strong>DDD</strong>, <strong>Message-Driven Architecture</strong>,
+                <strong>Event Sourcing</strong>, CQRS, MySQL, PostgreSQL, AWS, Docker, GitHub Actions,
+                GitLab CI/CD, Stripe, Google Maps API, GeoJSON
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="two-columns">
+            <div>
+                <h2 class="section-title">Education</h2>
+                <div class="education-item">
+                    <strong>Software Technology Engineering</strong>
+                    <div class="details">
+                        Autonomous University of Campeche (UACAM)<br>
+                        2018 – 2023
+                    </div>
+                </div>
+                <div class="education-item">
+                    <strong>Programming Technician</strong>
+                    <div class="details">
+                        CECYTEC Campeche<br>
+                        2015 – 2018
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">Languages</h2>
+                <div class="education-item">
+                    <strong>Spanish</strong>
+                    <div class="details">
+                        Native
+                    </div>
+                </div>
+                <div class="education-item">
+                    <strong>English</strong>
+                    <div class="details">
+                        Professional Working Proficiency<br>
+                        Technical reading & writing<br>
+                        Conversational fluency
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="project-item">
+                    <strong>
+                        <a href="https://github.com/MiguelMort09" target="_blank">
+                            github.com/MiguelMort09
+                        </a>
+                    </strong>
+                    <ul>
+                        <li>KOVAYA'S GYM (SaaS)</li>
+                        <li>KOVAYA POS</li>
+                        <li>University Student Portal</li>
+                        <li>Imnovart – Print Shop System</li>
+                        <li>Demographic Data Analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

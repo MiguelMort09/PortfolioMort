@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Miguel Ernesto Uicab Canabal</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 0.5in;
+        }
+        
+        body {
+            font-family: Calibri, Arial, sans-serif;
+            font-size: 9.5pt;
+            line-height: 1.1;
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 7.5in;
+            margin: 0 auto;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .mb-1 {
+            margin-bottom: 0.15rem;
+        }
+        
+        .mb-2 {
+            margin-bottom: 0.3rem;
+        }
+        
+        .mb-3 {
+            margin-bottom: 0.4rem;
+        }
+        
+        .mb-0 {
+            margin-bottom: 0;
+        }
+        
+        .font-bold {
+            font-weight: bold;
+        }
+        
+        h1 {
+            font-size: 16pt;
+            color: #2b4bb3;
+            letter-spacing: 0.5px;
+            font-weight: bold;
+            margin: 0 0 0.15rem 0;
+        }
+        
+        h2 {
+            font-size: 10.5pt;
+            color: #2b4bb3;
+            font-weight: bold;
+            margin: 0 0 0.2rem 0;
+            border-bottom: 1px solid #2b4bb3;
+            padding-bottom: 1px;
+        }
+        
+        h3 {
+            font-size: 9.5pt;
+            color: #1e40af;
+            font-weight: bold;
+            margin: 0;
+        }
+        
+        .subtitle {
+            font-size: 10.5pt;
+            color: #1e40af;
+            margin-bottom: 0.2rem;
+        }
+        
+        .contact {
+            font-size: 8.5pt;
+            color: #2c3e50;
+        }
+        
+        .text-justify {
+            text-align: justify;
+        }
+        
+        .highlight {
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.1rem;
+        }
+        
+        .job-date {
+            font-size: 9pt;
+            color: #1e40af;
+            font-weight: bold;
+            white-space: nowrap;
+            margin-left: 8px;
+        }
+        
+        .education-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.3rem;
+            font-size: 8.5pt;
+        }
+        
+        p {
+            margin: 0 0 0.2rem 0;
+        }
+        
+        .compact {
+            margin-bottom: 0.15rem;
+        }
+        
+        .project-item {
+            margin-bottom: 0.1rem;
+            font-size: 8.5pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="text-center mb-2">
+            <h1>MIGUEL ERNESTO UICAB CANABAL</h1>
+            <p class="subtitle">Full Stack Developer | Laravel & React Specialist | SaaS Architecture</p>
+            <p class="contact">📧 devmigueluicab@gmail.com 📱 +52 982 102 9769 🌐 miguelmort.dev 💻 github.com/MiguelMort09 📍 Querétaro, México</p>
+        </div>
+
+        <!-- Professional Profile -->
+        <div class="mb-2">
+            <h2>PROFESSIONAL PROFILE</h2>
+            <p class="text-justify" style="font-size: 9pt;">Full Stack Developer with 3+ years of enterprise experience building SaaS projects. Expert in translating business needs into scalable solutions using Laravel/React/Vue, with end-to-end capabilities from architecture design to AWS deployment. Specialized in DDD, Clean Architecture, multitenancy systems, and real-time applications. Proficient in PHP, JavaScript/TypeScript, Python, Java, and multiple databases.</p>
+        </div>
+
+        <!-- Technical Skills - 2 columns -->
+        <div class="mb-2">
+            <h2>TECHNICAL SKILLS</h2>
+            <div class="skills-grid">
+                <div>
+                    <p class="compact"><span class="highlight">Backend:</span> PHP 8.2+, Laravel 8-12, Python, Java, Livewire, REST/SOAP APIs, Laravel Reverb/Echo/Sanctum/Scout, Pest 4</p>
+                    <p class="compact"><span class="highlight">Frontend:</span> React 19, Next.js 15, Inertia.js, Vue.js, TypeScript 5.7, JavaScript ES6+, Tailwind, Radix UI, shadcn/ui</p>
+                    <p class="compact"><span class="highlight">DevOps:</span> AWS (EC2, RDS, S3), Docker, Nginx, GitHub Actions, GitLab CI/CD, Laravel Sail, Plesk</p>
+                </div>
+                <div>
+                    <p class="compact"><span class="highlight">Databases:</span> MySQL (Spatial), PostgreSQL, SQLite, Firestore, Redis, Query Optimization</p>
+                    <p class="compact"><span class="highlight">Integrations:</span> SAP, Stripe, CFDI, Google Maps, GeoJSON, Amazon SES, WorkOS SSO</p>
+                    <p class="compact"><span class="highlight">Architecture:</span> DDD, CQRS, Event Sourcing, Clean Architecture, SOLID, Agile/Scrum</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="mb-2">
+            <h2>PROFESSIONAL EXPERIENCE</h2>
+            
+            <!-- Independent Developer -->
+            <div class="mb-2">
+                <div class="job-header">
+                    <h3>Independent Developer / Freelance – SaaS Projects</h3>
+                    <span class="job-date">May 2024 - Present</span>
+                </div>
+                <p class="text-justify compact" style="font-size: 8.5pt;"><span class="highlight">Real-time Chat System:</span> Event-driven platform with Laravel 11 + React 19 + TypeScript 5.7. Laravel Reverb (WebSocket), 8 custom hooks, 25+ Radix UI components, 100% TypeScript coverage.</p>
+                <p class="text-justify compact" style="font-size: 8.5pt;"><span class="highlight">Electoral Platform - ELEKTOS:</span> DDD/Hexagonal architecture (Laravel 12 + React 19). 4 bounded contexts, GeoJSON visualization, 39 demographic categories, Redis cache, MySQL spatial indexes, WorkOS SSO. 109/109 tests passing.</p>
+                <p class="text-justify compact" style="font-size: 8.5pt;"><span class="highlight">KOVAYA'S GYM & POS:</span> Multitenancy SaaS with Laravel 11 + Inertia + React. Complete membership system, biometric access, inventory, electronic invoicing, AWS deployment.</p>
+                <p class="text-justify compact" style="font-size: 8.5pt;"><span class="highlight">University Portal:</span> Laravel 10 + Vue.js refactoring. Academic system with enrollment, grades, payments, 2FA. 60% performance improvement.</p>
+                <p class="text-justify" style="font-size: 8pt;"><span class="highlight">Tech:</span> Laravel 10/11/12, React 19, Vue.js, TypeScript 5.7, MySQL, PostgreSQL, AWS, Docker, Stripe, Google Maps API, Laravel Reverb/Echo</p>
+            </div>
+
+            <!-- LALA -->
+            <div class="mb-2">
+                <div class="job-header">
+                    <h3>Web Developer – LALA (Sauro Consulting)</h3>
+                    <span class="job-date">Nov 2023 - Apr 2024</span>
+                </div>
+                <p class="text-justify compact" style="font-size: 8.5pt;">Fullstack development for corporate portal with PHP 8+ and Laravel 9/10. SAP integration via SOAP/REST. Cross-platform mobile app with Apache Cordova. SQL optimization improving response times by 40%.</p>
+                <p style="font-size: 8pt;"><span class="highlight">Tech:</span> PHP 8+, Laravel 9/10, JavaScript ES6+, Apache Cordova, SAP, Amazon SES, MySQL</p>
+            </div>
+
+            <!-- Junkyard -->
+            <div class="mb-2">
+                <div class="job-header">
+                    <h3>Web Developer – Junkyard</h3>
+                    <span class="job-date">Nov 2023 - Feb 2024</span>
+                </div>
+                <p class="text-justify compact" style="font-size: 8.5pt;">Custom CMDB system with Laravel. Docker containerization, CI/CD pipeline, FAVEO ticket management configuration.</p>
+                <p style="font-size: 8pt;"><span class="highlight">Tech:</span> Laravel, JavaScript ES6+, Docker, FAVEO, MySQL, Git, CI/CD</p>
+            </div>
+
+            <!-- Grupo Icarus -->
+            <div class="mb-2">
+                <div class="job-header">
+                    <h3>Web Developer – Grupo Icarus</h3>
+                    <span class="job-date">Jul 2022 - Nov 2023</span>
+                </div>
+                <p class="text-justify compact" style="font-size: 8.5pt;">Legacy systems maintenance and modernization (PHP 7.x, Laravel 8). Jasper Reports for multi-format exports. Docker containerization, AWS infrastructure (EC2, RDS, S3). Agile/Scrum participation.</p>
+                <p style="font-size: 8pt;"><span class="highlight">Tech:</span> PHP 7.x, Laravel 8, JavaScript, Jasper Reports, Docker, AWS, MySQL</p>
+            </div>
+        </div>
+
+        <!-- Education & Projects in 2 columns -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
+            <!-- Education -->
+            <div>
+                <h2>EDUCATION</h2>
+                <div style="font-size: 8.5pt;">
+                    <p class="font-bold mb-0">Software Technology Engineering</p>
+                    <p class="mb-0">Autonomous Univ. of Campeche (UACAM)</p>
+                    <p class="mb-1">2018 - 2023 (On pause)</p>
+                    <p class="font-bold mb-0">Programming Technician</p>
+                    <p class="mb-0">CECYTEC Campeche</p>
+                    <p class="mb-0">2015 - 2018</p>
+                </div>
+            </div>
+
+            <!-- Featured Projects -->
+            <div>
+                <h2>FEATURED PROJECTS</h2>
+                <p class="mb-1" style="font-size: 8.5pt;">github.com/MiguelMort09</p>
+                <div style="font-size: 8pt;">
+                    <p class="project-item">• Chat System (Laravel Reverb + React 19)</p>
+                    <p class="project-item">• ELEKTOS (DDD + Hexagonal Architecture)</p>
+                    <p class="project-item">• KOVAYA'S GYM & POS (SaaS)</p>
+                    <p class="project-item">• University Portal</p>
+                    <p class="project-item">• Imnovart - Print Shop System</p>
+                    <p class="project-item">• Demographic Data Analysis</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
